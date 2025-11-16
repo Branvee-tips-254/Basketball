@@ -1,0 +1,4 @@
+body { font-family: Arial; background:#f4f4f4; padding:20px;}
+h1 { text-align:center; }
+.box { background:white; padding:15px; border-radius:8px; margin:15px 0;}
+.bar { height:20px; background:green; margin:3px 0; border-radius:5px;}
